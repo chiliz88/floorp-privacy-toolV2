@@ -1,0 +1,70 @@
+# Logs
+*.log
+*.tmp
+
+# Fichiers temporaires Windows
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Fichiers macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Fichiers éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sauvegardes et backups
+*.bak
+*.backup
+*~
+
+# Fichiers de sortie
+*.exe
+*.zip
+*.7z
+*.rar
+
+# Profiles utilisateur spécifiques
+user_prefs.js
+prefs-backup-*
+
+# Documentation générée
+docs/_build/
+docs/.doctrees/
+
+# Tests et coverage
+.coverage
+.pytest_cache/
+test-results/
+
+# Node.js (si ajouté plus tard)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (si ajouté plus tard)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Fichiers de configuration locaux
+config.local.*
+.env
+.env.local
+
+# Fichiers de cache
+.cache/
+*.cache
